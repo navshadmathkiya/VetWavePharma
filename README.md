@@ -104,13 +104,13 @@ The website is fully responsive and works perfectly on:
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/VetWave.git
+git clone https://github.com/navshadmathkiya/VetWavePharma.git
 ```
 
 Go to project directory
 
 ```bash
-cd VetWave
+cd VetWavePharma
 ```
 
 Open
